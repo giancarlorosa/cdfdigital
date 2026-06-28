@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+    <meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+    <link rel="pingback" href="../xmlrpc.php">
+    <title>Corrigindo HTTPS em seu site eliminando ocorrências de Mixed Content | CDF Digital</title>
+<link rel="alternate" type="application/rss+xml" title="Feed de CDF Digital &raquo;" href="../feed/" />
+<link rel="alternate" type="application/rss+xml" title="CDF Digital &raquo;  Feed de comentários" href="../comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="CDF Digital &raquo; Corrigindo HTTPS em seu site eliminando ocorrências de Mixed Content  Feed de comentários" href="../corrigindo-https-em-seu-site-eliminando-ocorrencias-de-mixed-content/feed/" />
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"http:\/\/s.w.org\/images\/core\/emoji\/72x72\/","ext":".png","source":{"concatemoji":"http:\/\/localhost:8082\/wp-includes\/js\/wp-emoji-release.min.js?ver=4.3.17"}};
+			!function(a,b,c){function d(a){var c=b.createElement("canvas"),d=c.getContext&&c.getContext("2d");return d&&d.fillText?(d.textBaseline="top",d.font="600 32px Arial","flag"===a?(d.fillText(String.fromCharCode(55356,56812,55356,56807),0,0),c.toDataURL().length>3e3):(d.fillText(String.fromCharCode(55357,56835),0,0),0!==d.getImageData(16,16,1,1).data[0])):!1}function e(a){var c=b.createElement("script");c.src=a,c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var f,g;c.supports={simple:d("simple"),flag:d("flag")},c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.simple&&c.supports.flag||(g=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",g,!1),a.addEventListener("load",g,!1)):(a.attachEvent("onload",g),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),f=c.source||{},f.concatemoji?e(f.concatemoji):f.wpemoji&&f.twemoji&&(e(f.twemoji),e(f.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link rel='stylesheet' id='contact-form-7-css'  href='../wp-content/plugins/contact-form-7/includes/css/styles.css' type='text/css' media='all' />
+<link rel='stylesheet' id='rs-plugin-settings-css'  href='../wp-content/plugins/revslider/rs-plugin/css/settings.css' type='text/css' media='all' />
+<style id='rs-plugin-settings-inline-css' type='text/css'>
+.tp-caption a{color:#ff7302;text-shadow:none;-webkit-transition:all 0.2s ease-out;-moz-transition:all 0.2s ease-out;-o-transition:all 0.2s ease-out;-ms-transition:all 0.2s ease-out}.tp-caption a:hover{color:#ffa902}
+</style>
+<link rel='stylesheet' id='inbound-shortcodes-css'  href='../wp-content/plugins/cta/shared/shortcodes/css/frontend-render.css' type='text/css' media='all' />
+<link rel='stylesheet' id='boostrap-css'  href='../wp-content/themes/masterstudy/assets/css/bootstrap.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-min-css'  href='../wp-content/themes/masterstudy/assets/css/font-awesome.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='font-icomoon-css'  href='../wp-content/themes/masterstudy/assets/css/icomoon.fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='fancyboxcss-css'  href='../wp-content/themes/masterstudy/assets/css/jquery.fancybox.css' type='text/css' media='all' />
+<link rel='stylesheet' id='select2-min-css'  href='../wp-content/themes/masterstudy/assets/css/select2.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='theme-style-less-css'  href='../wp-content/themes/masterstudy/assets/css/styles.css' type='text/css' media='all' />
+<link rel='stylesheet' id='theme-style-animation-css'  href='../wp-content/themes/masterstudy/assets/css/animation.css' type='text/css' media='all' />
+<link rel='stylesheet' id='theme-style-css'  href='../wp-content/themes/masterstudy/style.css' type='text/css' media='all' />
+<style id='theme-style-inline-css' type='text/css'>
+                                     
+</style>
+<!--[if IE, IE 10]>
+<link rel='stylesheet' id='theme-ie-styles-css'  href='../wp-content/themes/masterstudy/assets/css/ie.css' type='text/css' media='all' />
+<![endif]-->
+<link rel='stylesheet' id='skin_red_green-css'  href='../wp-content/themes/masterstudy/assets/css/skins/skin_red_green.css' type='text/css' media='all' />
+<link rel='stylesheet' id='skin_blue_green-css'  href='../wp-content/themes/masterstudy/assets/css/skins/skin_blue_green.css' type='text/css' media='all' />
+<link rel='stylesheet' id='skin_red_brown-css'  href='../wp-content/themes/masterstudy/assets/css/skins/skin_red_brown.css' type='text/css' media='all' />
+<link rel='stylesheet' id='skin_custom_color-css'  href='../wp-content/themes/masterstudy/assets/css/skins/skin_custom_color.css' type='text/css' media='all' />
+<link rel='stylesheet' id='js_composer_front-css'  href='../wp-content/plugins/js_composer/assets/css/js_composer.css' type='text/css' media='all' />
+<link rel='stylesheet' id='redux-google-fonts-stm_option-css'  href='http://fonts.googleapis.com/css?family=Montserrat%3A400%2C700%7COpen+Sans%3A300%2C400%2C600%2C700%2C800%2C300italic%2C400italic%2C600italic%2C700italic%2C800italic&#038;subset=latin&#038;ver=1782085648' type='text/css' media='all' />
+<script type='text/javascript' src='../wp-includes/js/jquery/jquery.js'></script>
+<script type='text/javascript' src='../wp-includes/js/jquery/jquery-migrate.min.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var inbound_settings = {"post_id":"2007","variation_id":"0","ip_address":"172.19.0.1","wp_lead_data":{"lead_id":null,"lead_email":null,"lead_uid":null},"admin_url":"http:\/\/localhost:8082\/wp-admin\/admin-ajax.php","track_time":"2026\/06\/22 11:36:23","post_type":"post","page_tracking":"on","search_tracking":"on","comment_tracking":"on","custom_mapping":[],"inbound_track_exclude":"","inbound_track_include":"","is_admin":""};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../wp-content/plugins/cta/shared/assets/js/frontend/analytics/inboundAnalytics.min.js'></script>
+<script type='text/javascript' src='../wp-content/plugins/revslider/rs-plugin/js/jquery.themepunch.tools.min.js'></script>
+<script type='text/javascript' src='../wp-content/plugins/revslider/rs-plugin/js/jquery.themepunch.revolution.min.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wc_add_to_cart_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/corrigindo-https-em-seu-site-eliminando-ocorrencias-de-mixed-content\/?wc-ajax=%%endpoint%%","i18n_view_cart":"Ver carrinho","cart_url":"","is_cart":"","cart_redirect_after_add":"no"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js'></script>
+<script type='text/javascript' src='../wp-content/plugins/js_composer/assets/js/vendors/woocommerce-add-to-cart.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var cta_variation = {"cta_id":null,"ajax_url":"http:\/\/localhost:8082\/wp-admin\/admin-ajax.php","admin_url":"http:\/\/localhost:8082\/wp-admin\/admin-ajax.php","home_url":"http:\/\/localhost:8082","disable_ajax":"0"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../wp-content/plugins/cta/assets/js/cta-variation.js'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='Conheça as ferramentas preferidas dos Front-end(ers)' href='../conheca-as-ferramentas-preferidas-dos-front-enders/index.html' />
+<link rel='next' title='Conheça 54 cursos de TI online e gratuitos para quem está sem dinheiro' href='../conheca-54-cursos-de-ti-online-e-gratuitos-para-quem-esta-sem-dinheiro/index.html' />
+<meta name="generator" content="WordPress 4.3.17" />
+<meta name="generator" content="WooCommerce 2.4.7" />
+<link rel='canonical' href='index.html' />
+<link rel='shortlink' href='../index.html' />
+		<script type="text/javascript">
+			jQuery(document).ready(function() {
+				// CUSTOM AJAX CONTENT LOADING FUNCTION
+				var ajaxRevslider = function(obj) {
+				
+					// obj.type : Post Type
+					// obj.id : ID of Content to Load
+					// obj.aspectratio : The Aspect Ratio of the Container / Media
+					// obj.selector : The Container Selector where the Content of Ajax will be injected. It is done via the Essential Grid on Return of Content
+					
+					var content = "";
+
+					data = {};
+					
+					data.action = 'revslider_ajax_call_front';
+					data.client_action = 'get_slider_html';
+					data.token = '976d6eca39';
+					data.type = obj.type;
+					data.id = obj.id;
+					data.aspectratio = obj.aspectratio;
+					
+					// SYNC AJAX REQUEST
+					jQuery.ajax({
+						type:"post",
+						url:"../wp-admin/admin-ajax.php",
+						dataType: 'json',
+						data:data,
+						async:false,
+						success: function(ret, textStatus, XMLHttpRequest) {
+							if(ret.success == true)
+								content = ret.data;								
+						},
+						error: function(e) {
+							console.log(e);
+						}
+					});
+					
+					 // FIRST RETURN THE CONTENT WHEN IT IS LOADED !!
+					 return content;						 
+				};
+				
+				// CUSTOM AJAX FUNCTION TO REMOVE THE SLIDER
+				var ajaxRemoveRevslider = function(obj) {
+					return jQuery(obj.selector+" .rev_slider").revkill();
+				};
+
+				// EXTEND THE AJAX CONTENT LOADING TYPES WITH TYPE AND FUNCTION
+				var extendessential = setInterval(function() {
+					if (jQuery.fn.tpessential != undefined) {
+						clearInterval(extendessential);
+						if(typeof(jQuery.fn.tpessential.defaults) !== 'undefined') {
+							jQuery.fn.tpessential.defaults.ajaxTypes.push({type:"revslider",func:ajaxRevslider,killfunc:ajaxRemoveRevslider,openAnimationSpeed:0.3});   
+							// type:  Name of the Post to load via Ajax into the Essential Grid Ajax Container
+							// func: the Function Name which is Called once the Item with the Post Type has been clicked
+							// killfunc: function to kill in case the Ajax Window going to be removed (before Remove function !
+							// openAnimationSpeed: how quick the Ajax Content window should be animated (default is 0.3)
+						}
+					}
+				},30);
+			});
+		</script>
+		
+<!--BEGIN: TRACKING CODE MANAGER BY INTELLYWP.COM IN HEAD//-->
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '414293058766577'); // Insert your pixel ID here.
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=414293058766577&ev=PageView&noscript=1"
+/></noscript>
+<!-- DO NOT MODIFY -->
+<!-- End Facebook Pixel Code -->
+<!--END: https://wordpress.org/plugins/tracking-code-manager IN HEAD//-->	<script type="text/javascript">
+		var ajaxurl = '../wp-admin/admin-ajax.php';
+	</script>
+<link rel="shortcut icon" type="image/x-icon" href="../wp-content/uploads/2015/08/favicon.ico" />
+	<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style>
+<meta name="generator" content="Powered by Visual Composer - drag and drop page builder for WordPress."/>
+<!--[if IE 8]><link rel="stylesheet" type="text/css" href="../wp-content/plugins/js_composer/assets/css/vc-ie8.css" media="screen"><![endif]--><!-- Tracking code easily added by NK Google Analytics -->
+<script type="text/javascript"> 
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ 
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), 
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) 
+})(window,document,'script','https://www.google-analytics.com/analytics.js','ga'); 
+ga('create', 'UA-9487739-14', 'auto'); 
+ga('send', 'pageview'); 
+</script> 
+<style type="text/css" title="dynamic-css" class="options-output">.logo-unit .logo{font-family:Montserrat;color:#fff;font-size:23px;}.header_top_bar, .header_top_bar a{font-family:Montserrat;font-weight:normal;font-style:normal;color:#aaaaaa;font-size:12px;}body, .normal_font{font-family:"Open Sans";color:#555555;font-size:14px;}.header-menu{font-family:Montserrat;font-weight:900;color:#fff;}h1,.h1,h2,.h2,h3,.h3,h4,.h4,h5,.h5,h6,.h6,.heading_font,.widget_categories ul li a,.sidebar-area .widget ul li a,.select2-selection__rendered,blockquote,.select2-chosen,.vc_tta-tabs.vc_tta-tabs-position-top .vc_tta-tabs-container .vc_tta-tabs-list li.vc_tta-tab a,.vc_tta-tabs.vc_tta-tabs-position-left .vc_tta-tabs-container .vc_tta-tabs-list li.vc_tta-tab a{font-family:Montserrat;color:#333333;}h1,.h1{font-weight:700;font-size:50px;}h2,.h2{font-weight:700;font-size:32px;}h3,.h3{font-weight:700;font-size:18px;}h4,.h4,blockquote{font-weight:400;font-size:16px;}h5,.h5,.select2-selection__rendered{font-weight:700;font-size:14px;}h6,.h6,.widget_pages ul li a, .widget_nav_menu ul li a, .footer_menu li a,.widget_categories ul li a,.sidebar-area .widget ul li a{font-weight:400;font-size:12px;}#footer_top{background-color:#414b4f;}#footer_bottom{background-color:#414b4f;}#footer_copyright{background-color:#414b4f;}</style><noscript><style> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript><script type="text/javascript">
+	var trackcmp_email = '';
+	var trackcmp = document.createElement("script");
+	trackcmp.async = true;
+	trackcmp.type = 'text/javascript';
+	trackcmp.src = '//trackcmp.net/visit?actid=999688018&e='+encodeURIComponent(trackcmp_email)+'&r='+encodeURIComponent(document.referrer)+'&u='+encodeURIComponent(window.location.href);
+	var trackcmp_s = document.getElementsByTagName("script");
+	if (trackcmp_s.length) {
+		trackcmp_s[0].parentNode.appendChild(trackcmp);
+	} else {
+		var trackcmp_h = document.getElementsByTagName("head");
+		trackcmp_h.length && trackcmp_h[0].appendChild(trackcmp);
+	}
+</script>
+</head>
+<body class="single single-post postid-2007 single-format-standard  wpb-js-composer js-comp-ver-4.6.2 vc_responsive">
+        <div ></div>
+	<div id="wrapper">
+				
+		<div id="header" class="transparent_header_off" data-color="" >
+							<div class="header_top_bar" style="background-color:#333">
+	<div class="container">
+						<div class="clearfix">
+													
+			<!-- Header Top bar Login -->
+												<div class="pull-right hidden-xs">
+						<div class="header_login_url">
+															<a href="../my-account/">
+									<i class="fa fa-user"></i>Conecte-se								</a>
+								<span class="vertical_divider"></span>
+								<a href="../my-account/">Registrar</a>
+													</div>
+					</div>
+										
+						<!-- Header top bar Socials -->
+							<div class="pull-right">
+					<div class="header_top_bar_socs">
+						<ul class="clearfix">
+							<li><a href='https://www.facebook.com/cdfdigital'><i class='fa fa-facebook'></i></a></li><li><a href='https://twitter.com/cdfdigital'><i class='fa fa-twitter'></i></a></li><li><a href='https://github.com/cdfdigital'><i class='fa fa-git'></i></a></li>						</ul>
+					</div>
+				</div>
+						
+					</div>
+	</div>
+</div>						
+			<!-- Check if transparent header chosen -->
+			
+						
+			<div class="header_default">
+				
+<div class="container">
+    <div class="row">
+	    <div class="col-md-3 col-sm-12 col-xs-12">
+		    <div class="logo-unit">
+		        			        <a href="../index.html">
+						<img class="img-responsive logo_transparent_static visible" src="../wp-content/uploads/2015/08/cdf_digital_logo.png" style="width: 253px;" alt="CDF Digital"/>
+									        </a>
+						    </div>
+		    
+	        <!-- Navbar toggle MOBILE -->
+		    <button type="button" class="navbar-toggle collapsed hidden-lg hidden-md" data-toggle="collapse" data-target="#header_menu_toggler">
+				<span class="sr-only">Toggle navigation</span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</button>
+	    </div> <!-- md-3 -->
+	    
+	  
+	    
+	    
+	    <!-- MObile menu -->
+	    <div class="col-xs-12 col-sm-12 visible-xs visible-sm">
+		    <div class="collapse navbar-collapse header-menu-mobile" id="header_menu_toggler">
+			    <ul class="header-menu clearfix">
+				    <li id="menu-item-1510" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1510"><a href="../index.html">início</a></li>
+<li id="menu-item-1536" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1536"><a href="../sobre-nos/index.html">Sobre nós</a></li>
+<li id="menu-item-1626" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1626"><a href="../cursos-2/index.html">Cursos</a></li>
+<li id="menu-item-1538" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1538"><a href="../instrutores/index.html">Instrutores</a></li>
+<li id="menu-item-1537" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-1537"><a href="../blog/index.html">Blog</a></li>
+<li id="menu-item-1532" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1532"><a href="../contato/index.html">Contato</a></li>
+                    <li>
+                    	<form role="search" method="get" id="searchform-mobile" action="#" onsubmit="return false;">
+						    <div class="search-wrapper">
+						        <input placeholder="Pesquisa ..." type="text" class="form-control search-input" value="" name="s" />
+						        <button type="submit" class="search-submit" ><i class="fa fa-search"></i></button>
+						    </div>
+						</form>
+                    </li>
+			    </ul>
+		    </div>
+	    </div>
+	    
+	    <!-- Desktop menu -->
+	    <div class="col-md-8 col-md-offset-1 col-sm-9 col-sm-offset-0 hidden-xs hidden-sm">
+		    		    
+		    
+		    <div class="header_main_menu_wrapper clearfix" style="margin-top:9px;">
+			    <div class="pull-right hidden-xs">
+				    <div class="search-toggler-unit">
+				    	<div class="search-toggler" data-toggle="modal" data-target="#searchModal"><i class="fa fa-search"></i></div>
+				    </div>
+			    </div>
+			    
+			    <div class="collapse navbar-collapse pull-right">
+				    <ul class="header-menu clearfix">
+					    <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1510"><a href="../index.html">início</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1536"><a href="../sobre-nos/index.html">Sobre nós</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1626"><a href="../cursos-2/index.html">Cursos</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1538"><a href="../instrutores/index.html">Instrutores</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-1537"><a href="../blog/index.html">Blog</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1532"><a href="../contato/index.html">Contato</a></li>
+				    </ul>
+			    </div>
+			    
+		    </div>
+	    </div><!-- md-8 desk menu -->
+	    
+    </div> <!-- row -->
+</div> <!-- container -->			</div>
+		</div> <!-- id header -->
+		<div id="main">		<div class="stm_single_post">
+		    
+
+
+
+
+		<!-- Title -->
+	
+		    <div class="entry-header clearfix" style="background-image: url(../wp-content/uploads/2015/07/fundo-sobre-nos.png); background-repeat: repeat;">
+		    <div class="container">
+		        		        <div class="entry-title-left">
+		            <div class="entry-title">
+		                <h1 style="">Blog</h1>
+		                		                		            </div>
+		        </div>
+		        <div class="entry-title-right">
+			        							        </div>
+		        		    </div>
+	    </div>
+	
+<!-- Breads -->	
+    				<div class="stm_breadcrumbs_unit">
+					<div class="container">
+						<div class="navxtBreads">
+							<!-- Breadcrumb NavXT 5.2.2 -->
+<span typeof="v:Breadcrumb"><a rel="v:url" property="v:title" title="Go to CDF Digital." href="../index.html" class="home">CDF Digital</a></span> &gt; <span typeof="v:Breadcrumb"><a rel="v:url" property="v:title" title="Go to Blog." href="../blog/index.html" class="post-root post post-post">Blog</a></span> &gt; <span typeof="v:Breadcrumb"><a rel="v:url" property="v:title" title="Go to the SEO category archives." href="../category/seo/index.html" class="taxonomy category">SEO</a></span> &gt; <span typeof="v:Breadcrumb"><span property="v:title">Corrigindo HTTPS em seu site eliminando ocorrências de Mixed Content</span></span>						</div>
+					</div>
+				</div>
+		    	<div class="container blog_main_layout_grid">
+		
+    	<div class="row"><div class="col-lg-9 col-md-9 col-sm-12 col-xs-12">    		<div class="blog_layout_list sidebar_position_right">
+	    		<div class="stm_post_unit">
+				    <div class="stm_post_info">
+						<h1 class="h2 post_title">Corrigindo HTTPS em seu site eliminando ocorrências de Mixed Content</h1>
+						<div class="stm_post_details clearfix">
+							<ul class="clearfix post_meta">
+								<li class="post_date h6"><i class="fa fa-clock-o"></i><span>22 de setembro de 2016</span></li>
+								<li class="post_by h6"><i class="fa fa-user"></i>Postado por: <span>Giancarlo</span></li>		
+																									<li class="post_cat h6"><i class="fa fa-flag"></i>
+										Categoria:									
+																					<a href="../category/seo/index.html"><span>SEO</span></a>
+																			</li>
+															</ul>
+							<div class="comments_num">
+								<a href="index.html#comments" class="post_comments h6"><i class="fa fa-comments-o"></i> 2 Comentários </a>
+							</div>
+						</div>
+																				<div class="post_thumbnail">
+								<img width="840" height="430" src="../wp-content/uploads/2015/09/resolvendo-mixed-content-capa-840x430.jpg" class="img-responsive wp-post-image" alt="Quebra de certificado com mixed content" />							</div>
+											</div>
+											<div class="text_block clearfix">
+							<div class="vc_row wpb_row vc_row-fluid"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="wpb_wrapper">
+	<div class="wpb_text_column wpb_content_element ">
+		<div class="wpb_wrapper">
+			<p>Ano passado o Google anunciou que está cada vez mais preocupado com a segurança da internet, por este motivo ele passou a dar mais força nos resultados orgânicos para sites seguros. Começou então uma corrida para implementar certificados de segurança em todos os sites, torando-se parte essencial da publicação de um novo projeto.</p>
+<p>Mas por ser um processo relativamente novo ainda falta um pouco de conhecimento sobre o que é e como implementá-lo.  Esta falta de conhecimento geralmente causa um problema bastante comum mas de simples resolução, muitas vezes não compreendido por todos, que é a quebra do certificado de segurança.</p>
+<p>Muitos acham que basta adquirir o certificado e solicitar para que o suporte de sua hospedagem realize a instalação do mesmo. Ansiosos aparição do famoso cadeado verde mostrando que seu site agora está seguro, muitos se deparando com o seguinte problema:</p>
+<p><img class="aligncenter wp-image-2013 size-full" src="../wp-content/uploads/2015/09/corrigindo-https-mixed-content-certificado-quebrado1.jpg" alt="Certificado SSL quebrado por mixed content" width="647" height="215" /></p>
+<p>Mas para que você saiba como corrigi-lo, é muito importante que você entenda o que é um certificado <strong>SSL</strong> e como ele funciona.</p>
+<h2>SSL e o significado de &#8220;site seguro&#8221;</h2>
+<p>Todos os sites começam seu endereço com <strong>HTTP</strong>, indicando que ele está sobre um protocolo de transferência de dados na internet. O problema é que estes dados são facilmente acessados e capturados, tornando o usuário vulnerável contra fraudes. Para proteger estas informações é necessário criptografar todo o dado trafegado, colocando seu site em um ambiente seguro através de um certificado de segurança <a href="https://pt.wikipedia.org/wiki/Transport_Layer_Security" target="_blank">TSL ou SSL</a>.</p>
+<p>Após a instalação deste certificado em seu servidor o endereço de seu site vai passar a ter um &#8220;<strong>S</strong>&#8221; ao final do protocolo, que significa &#8220;<em>Secure</em>&#8220;, e também um ícone de cadeado, informando que ele é um site seguro.</p>
+<p><img class="aligncenter wp-image-2014 size-full" src="../wp-content/uploads/2015/09/corrigindo-https-mixed-content-certificado-funcionando.jpg" alt="Certificado SSL instalado e funcionando" width="647" height="215" /></p>
+<p>&nbsp;</p>
+<h2>Mixed Content e a quebra do certificado de segurança</h2>
+<p>O que muitos não sabem é que não adianta colocar o site em um ambiente seguro se o conteúdo que você disponibiliza não é seguro para seu usuário. Hoje em dia a maioria dos projetos faz uso de dependências externas, como fontes e scripts. Caso você referencie um conteúdo que não é seguro, que não possui <strong>HTTPS</strong>, um erro de &#8220;<strong>mixed content</strong>&#8221; é gerado, causando a quebra do certificado de segurança de seu site.</p>
+<p><img class="aligncenter wp-image-2019 size-full" src="../wp-content/uploads/2015/09/corrigindo-https-mixed-content-console-chrome.jpg" alt="Console do Chrome mostrando erros de Mixed content" width="733" height="127" /></p>
+<p>Note na imagem acima que apesar do site possuir SSL funcionando normalmente ele está tentando carregar um conteúdo que não possui HTTPS, quebrando o certificado e gerando um alerta de &#8220;<em>mixed content</em>&#8220;.</p>
+<p>Este problema também ocorre com bastante frequência em blogs, isso porque o autor pode necessitar criar uma referência para uma matéria ou site associado e o mesmo nem sempre possui HTTPS. Este tipo de referência também causa a quebra do certificado de segurança. A notícia boa é que resolver este problema é muito simples.</p>
+<h2>Eliminando ocorrências de &#8220;mixed content&#8221; de seu site</h2>
+<p>A regra é muito simples: Todos os links e referências contidas em seu site <strong>devem possuir HTTPS</strong>.</p>
+<p><strong>Exemplo:</strong></p>
+<pre>&lt;link <span class="html-attribute-name">rel</span>='<span class="html-attribute-value">stylesheet</span>' <span class="html-attribute-name">href</span>='https://seudominio.com.br/css/style.css' <span class="html-attribute-name">type</span>='<span class="html-attribute-value">text/css</span>' <span class="html-attribute-name">media</span>='<span class="html-attribute-value">all</span>' /&gt;</pre>
+<pre><span class="html-tag">&lt;script <span class="html-attribute-name">type</span>='<span class="html-attribute-value">text/javascript</span>' <span class="html-attribute-name">src</span>='https://seudominio.com.br/js/jquery/jquery.js'&gt;</span><span class="html-tag">&lt;/script&gt;</span></pre>
+<pre>&lt;img src=”https://seudominio.com.br/img/image.png”&gt;</pre>
+<p>Você também pode utilizar <strong>Protocolo de URLs Relativas</strong> que serve automaticamente tanto HTTP quanto HTTPS, escolhendo a opção mais apropriada dependendo do protocolo ao qual ele está se conectando. Para este caso você tem que ter certeza que o servidor do outro lado possui HTTPS.</p>
+<p>Para utilizar o Protocolo de URLs Relativas basta retirar o HTTP da frente e deixar apenas duas barras no início da URL.</p>
+<p><strong>Exemplo: </strong></p>
+<pre>&lt;link <span class="html-attribute-name">rel</span>='<span class="html-attribute-value">stylesheet</span>' <span class="html-attribute-name">href</span>='//seudominio.com.br/css/style.css' <span class="html-attribute-name">type</span>='<span class="html-attribute-value">text/css</span>' <span class="html-attribute-name">media</span>='<span class="html-attribute-value">all</span>' /&gt;</pre>
+<pre><span class="html-tag">&lt;script <span class="html-attribute-name">type</span>='<span class="html-attribute-value">text/javascript</span>' <span class="html-attribute-name">src</span>='//seudominio.com.br/js/jquery/jquery.js'&gt;</span><span class="html-tag">&lt;/script&gt;</span></pre>
+<pre>&lt;img src=”//seudominio.com.br/img/image.png”&gt;</pre>
+<p>Para localizar as ocorrências de <em>mixed content</em> em seu site você pode usar tanto os navegadores <strong>FireFox</strong> quanto o <strong>Google Chrome</strong>. Basta realizar os seguintes passos:</p>
+<ul>
+<li>Abra seu site no <strong>FireFox</strong> ou no Google <strong>Chrome</strong></li>
+<li>No <strong>FireFox</strong> aperte <span style="color: #ff0000;"><strong>Ctrl</strong></span>+<span style="color: #ff0000;"><strong>Shift</strong></span>+<span style="color: #ff0000;"><strong>K</strong></span> para acessar o console do navegador</li>
+<li>No Google Chrome aperte <span style="color: #ff0000;"><strong>Ctrl</strong></span>+<span style="color: #ff0000;"><strong>Shift</strong></span>+<span style="color: #ff0000;"><strong>J</strong></span> para acessar o console do navegador</li>
+<li>Recarregue sua página clicando em F5</li>
+</ul>
+<p>Desta forma você vai obter todas as ocorrências de <em>mixed content</em> em seu site. A partir deste momento você deve entrar em seu código fonte e corrigir estas referências, adotando assim o <strong>HTTPS</strong>.</p>
+<p><a href="../wp-content/uploads/2015/09/console-chrome-listagem-mixed-content.jpg" target="_blank"><img class="aligncenter wp-image-2036 size-full" src="../wp-content/uploads/2015/09/console-chrome-listagem-mixed-content.jpg" alt="Console do Google Chrome listando problemas de mixed content" width="1918" height="985" /></a></p>
+<h2>Mixed Content no WordPress</h2>
+<p>O WordPress se tornou uma ferramenta maior do que um simples administrador de blogs. Ele pode ser qualquer coisa nos dias de hoje, sendo desde um site de notícias até uma complexa loja virtual, e isso tudo graças a uma quantidade quasse infinita de <strong>plugins</strong>. A questão é que estes plugins são ao mesmo tempo sua cruz e sua salvação.</p>
+<p>Dependendo o plugin ou tema que você instala, eles podem vir com referências fixas apontando para <strong>HTTP</strong>, quebrando o certificado de segurança em determinadas páginas. Mas não se preocupe, pois a solução é bem mais simples do que parece.</p>
+<p>Primeiramente vamos ajustar as configurações gerais de seu site. Dentro do administrador de seu WordPress, vá em <strong>Configurações</strong> &gt; <strong>Geral</strong>. Nesta página você deverá configurar os campos <strong>Endereço do WordPress (URL)</strong> e <strong>Endereço do Site (URL)</strong>, ambos contento o novo link seguro.</p>
+<p><img class="aligncenter wp-image-2024 size-full" src="../wp-content/uploads/2015/09/corrigindo-https-mixed-content-wordpress-configuracoes-gerais.jpg" alt="Configurações gerais do WordPress" width="1147" height="287" /></p>
+<p>Feito isso, instale o plugin chamado <strong>Really Simple SSL. </strong>Para isso vá em <strong>Plugins</strong> &gt; <strong>Adicionar novo</strong>, e no campo de busca digite o nome indicado.</p>
+<p><img class="aligncenter wp-image-2025 size-full" src="../wp-content/uploads/2015/09/corrigindo-https-mixed-content-wordpress-plugin-really-simple-ssl.jpg" alt="Wordpress plugin Really Simple SSL" width="1732" height="367" /></p>
+<p>Depois de instalado, basta ativá-lo e pronto. Atualize sua página que neste ponto você já deverá estar vendo o tão pedido cadeado verde.</p>
+<p><img class="aligncenter wp-image-2014 size-full" src="../wp-content/uploads/2015/09/corrigindo-https-mixed-content-certificado-funcionando.jpg" alt="Certificado SSL instalado e funcionando" width="647" height="215" /></p>
+<p>&nbsp;</p>
+<p>Estes simples passos podem resolver 99% dos seus problemas. De qualquer forma ainda podem existir outros plugins ou referências que o <strong>Really Simple SSL</strong> não tenha conseguido corrigir. Para estes casos medidas mais duras deverão ser tomadas. Você terá que abrir o código fonte de sua aplicação e ajustar na mão estas referências. Mas sinceramente são raro os casos.</p>
+<h2>Conclusão</h2>
+<p>Ter um site seguro na internet hoje em dia é uma tarefa bem fácil. Além de melhorar seu posicionamento em buscas orgânicas ainda protege seu usuário contra possíveis fraudes, criptografando todo o conteúdo trafegado em seu site.</p>
+<p>Para isso basta adquirir um certificado TSL ou SSL e solicitar ao seu servidor de hospedagem que proceda com a implementação. Em pouco tempo você já estará com HTTPS funcionando e seu belíssimo cadeado verde na URL de seu site.</p>
+<p>Mas preste bastante atenção em relação ao conteúdo externo que você irá disponibilizar. Tenha certeza que ele também é seguro para seu usuário, evitando assim a quebra do certificado de segurança.</p>
+<p>Bem, era isso.<br />
+Espero que este artigo tenha ajudado.<br />
+Se ficou alguma dúvida, sugestão, ou até mesmo uma correção no conteúdo apresentado, deixe seu comentário.</p>
+<p>Um grande abraço a todos.</p>
+
+		</div> 
+	</div> </div></div></div>
+						</div>
+						    		</div> <!-- stm_post_unit -->
+					
+						        
+		        <div class="row mg-bt-10">
+			        <div class="col-md-8 col-sm-8">
+				        <div class="stm_post_tags widget_tag_cloud">
+															<div class="tagcloud">
+																			<a href="../tag/certificado-de-seguranca/index.html">Certificado de segurança</a>
+																			<a href="../tag/firefox/index.html">Firefox</a>
+																			<a href="../tag/google-chrome/index.html">Google Chrome</a>
+																			<a href="../tag/https/index.html">HTTPS</a>
+																			<a href="../tag/mixed-content/index.html">Mixed content</a>
+																			<a href="../tag/seo/index.html">SEO</a>
+																			<a href="../tag/site-seguro/index.html">Site seguro</a>
+																			<a href="../tag/ssl/index.html">SSL</a>
+																			<a href="../tag/website/index.html">Website</a>
+																			<a href="../tag/wordpress/index.html">wordpress</a>
+																	</div>
+													</div>
+			        </div>
+			        <div class="col-md-4 col-sm-4">
+						<div class="pull-right xs-pull-left">
+							<div class="stm_share">
+								<label>Share:</label>
+								<span class='st_facebook_large' displayText=''></span>
+								<span class='st_twitter_large' displayText=''></span>
+								<span class='st_googleplus_large' displayText=''></span>
+								<script type="text/javascript">var switchTo5x=true;</script>
+								<script type="text/javascript" src="https://ws.sharethis.com/button/buttons.js"></script>
+								<script type="text/javascript">stLight.options({doNotHash: false, doNotCopy: false, hashAddressBar: false});</script>
+							</div>
+						</div>
+			        </div>
+		        </div> <!-- row -->
+		        
+		        			        <div class="stm_author_box clearfix">
+				        <div class="author_name">
+							<h4>Autor: Giancarlo</h4>
+						</div>
+						<div class="author_avatar">
+							<img alt='' src='http://1.gravatar.com/avatar/1f329e1561af083ba0552407b3cf6658?s=174&#038;d=mm&#038;r=g' srcset='http://1.gravatar.com/avatar/1f329e1561af083ba0552407b3cf6658?s=348&amp;d=mm&amp;r=g 2x' class='avatar avatar-174 photo' height='174' width='174' />							<div class="author_info">
+								<div class="author_content">Profissional com mais de 10 anos de experiência em desenvolvimento web, hoje trabalho principalmente com criação e manutenção de sistemas baseados em PHP, HTML, CSS e JS. O gosto por padrões e metodologias me fez uma pessoa que está sempre estudando a melhor forma de executar um processo ou uma tarefa em específico.</div>
+							</div>
+						</div>
+					</div>
+									
+		        <div class="multiseparator"></div>
+		        					<div class="stm_post_comments">
+						
+<div id="comments" class="comments-area">
+
+			<h3 class="comments-title">
+			2 Comentários		</h3>
+
+		<ul class="comment-list list-unstyled">
+					<li class="comment even thread-even depth-1" id="comment-51">
+					<div id="div-comment-51" class="comment-body clearfix">
+							<div class="vcard">
+				<img alt='' src='http://2.gravatar.com/avatar/b0e2e86e4856a284c344e11cf5f670e6?s=75&#038;d=mm&#038;r=g' srcset='http://2.gravatar.com/avatar/b0e2e86e4856a284c344e11cf5f670e6?s=150&amp;d=mm&amp;r=g 2x' class='avatar avatar-75 photo' height='75' width='75' />			</div>
+				<div class="comment-info clearfix">
+			<div class="comment-author pull-left"><span class="h4">André Scherrer</span></div>
+			<div class="comment-meta commentmetadata pull-right">
+				<a href="index.html#comment-51">
+					22 de setembro de 2015 12:13				</a>
+				<span class="h6"><a rel='nofollow' class='comment-reply-link' href='../corrigindo-https-em-seu-site-eliminando-ocorrencias-de-mixed-content/?replytocom=51#respond' onclick='return addComment.moveForm( "div-comment-51", "51", "respond", "2007" )' aria-label='Responder para André Scherrer'><span class = \ "vertical_divider "> </ span> Responder <i class = \ "fa fa-resposta "> </ i></a></span>
+				<span class="h6"></span>
+			</div>
+					</div>
+		<div class="comment-text">
+			<p>Excelente artigo, parabéns!</p>
+<p>Abs</p>
+		</div>
+	
+					</div>
+			</li><!-- #comment-## -->
+		<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-63">
+					<div id="div-comment-63" class="comment-body clearfix">
+							<div class="vcard">
+				<img alt='' src='http://0.gravatar.com/avatar/ce146050776af4d17dcf0c39744eca77?s=75&#038;d=mm&#038;r=g' srcset='http://0.gravatar.com/avatar/ce146050776af4d17dcf0c39744eca77?s=150&amp;d=mm&amp;r=g 2x' class='avatar avatar-75 photo' height='75' width='75' />			</div>
+				<div class="comment-info clearfix">
+			<div class="comment-author pull-left"><span class="h4">Gabriela</span></div>
+			<div class="comment-meta commentmetadata pull-right">
+				<a href="index.html#comment-63">
+					27 de abril de 2017 08:54				</a>
+				<span class="h6"><a rel='nofollow' class='comment-reply-link' href='../corrigindo-https-em-seu-site-eliminando-ocorrencias-de-mixed-content/?replytocom=63#respond' onclick='return addComment.moveForm( "div-comment-63", "63", "respond", "2007" )' aria-label='Responder para Gabriela'><span class = \ "vertical_divider "> </ span> Responder <i class = \ "fa fa-resposta "> </ i></a></span>
+				<span class="h6"></span>
+			</div>
+					</div>
+		<div class="comment-text">
+			<p>Salvou minha vida &lt;3</p>
+		</div>
+	
+					</div>
+			</li><!-- #comment-## -->
+		</ul>
+		
+		<div class="multiseparator"></div>
+
+		
+	
+	
+							<div id="respond" class="comment-respond">
+				<h3 id="reply-title" class="comment-reply-title">Deixe uma resposta <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancelar resposta</a></small></h3>
+									<form method="post" id="commentform" class="comment-form" novalidate action="#" onsubmit="return false;">
+																										<div class="row">
+							<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
+								<div class="form-group comment-form-author">
+			            			<input placeholder="Nome *" class="form-control" name="author" type="text" value="" size="30" aria-required='true' />
+		                        </div>
+		                    </div>
+<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
+							<div class="form-group comment-form-email">
+								<input placeholder="Email *" class="form-control" name="email" type="email" value="" size="30" aria-required='true' />
+							</div>
+						</div>
+</div>
+												<div class="form-group comment-form-comment">
+							        <textarea placeholder="Message *" class="form-control" name="comment" rows="9" aria-required="true"></textarea>
+								  </div>						
+						<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Publicar comentário" /> <input type='hidden' name='comment_post_ID' value='2007' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="2ac347d36f" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="184"/></p>					</form>
+							</div><!-- #respond -->
+			
+</div>					</div>
+					    	</div>
+		</div>		<div class="col-lg-3 col-md-3 hidden-sm hidden-xs">			<div class="sidebar-area sidebar-area-right">
+				<div class="vc_row wpb_row vc_row-fluid"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="wpb_wrapper">
+	<div class="wpb_widgetised_column wpb_content_element">
+		<div class="wpb_wrapper">
+			<aside id="search-2" class="widget widget_search"><form role="search" method="get" class="search-form" action="#" onsubmit="return false;">
+				<label>
+					<span class="screen-reader-text">Pesquisar por:</span>
+					<input type="search" class="search-field" placeholder="Pesquisar &hellip;" value="" name="s" title="Pesquisar por:" />
+				</label>
+				<input type="submit" class="search-submit" value="Pesquisar" />
+			</form></aside>		<aside id="recent-posts-2" class="widget widget_recent_entries">		<div class="widget_title"><h3>Tópicos recentes</h3></div>		<ul>
+					<li>
+				<a href="../voce-vive-com-seguranca-no-mundo-cibernetico/index.html">Você vive com segurança no mundo cibernético?</a>
+						</li>
+					<li>
+				<a href="../3-dicas-para-se-tornar-um-programador-melhor-sem-sair-de-casa/index.html">3 dicas para se tornar um programador melhor sem sair de casa</a>
+						</li>
+					<li>
+				<a href="../veja-o-trabalho-de-um-programador-em-tempo-real-com-live-coding/index.html">Veja o trabalho de um programador em tempo real com Live Coding</a>
+						</li>
+					<li>
+				<a href="../consiga-ate-400-mais-inscritos-no-youtube-com-uma-simples-dica/index.html">Consiga até 400% mais inscritos no Youtube com uma simples dica</a>
+						</li>
+					<li>
+				<a href="../conheca-54-cursos-de-ti-online-e-gratuitos-para-quem-esta-sem-dinheiro/index.html">Conheça 54 cursos de TI online e gratuitos para quem está sem dinheiro</a>
+						</li>
+				</ul>
+		</aside><aside id="recent-comments-2" class="widget widget_recent_comments"><div class="widget_title"><h3>Comentários</h3></div><ul id="recentcomments"><li class="recentcomments"><span class="comment-author-link">Klisóstom</span> em <a href="../conheca-as-ferramentas-preferidas-dos-front-enders/index.html#comment-64">Conheça as ferramentas preferidas dos Front-end(ers)</a></li><li class="recentcomments"><span class="comment-author-link">Gabriela</span> em <a href="index.html#comment-63">Corrigindo HTTPS em seu site eliminando ocorrências de Mixed Content</a></li><li class="recentcomments"><span class="comment-author-link">mmoacir</span> em <a href="../voce-sabe-quando-deve-usar-name-ou-id-no-html/index.html#comment-56">Você sabe quando deve usar NAME ou ID no HTML?</a></li><li class="recentcomments"><span class="comment-author-link">ALe</span> em <a href="../consiga-ate-400-mais-inscritos-no-youtube-com-uma-simples-dica/index.html#comment-52">Consiga até 400% mais inscritos no Youtube com uma simples dica</a></li><li class="recentcomments"><span class="comment-author-link">André Scherrer</span> em <a href="index.html#comment-51">Corrigindo HTTPS em seu site eliminando ocorrências de Mixed Content</a></li></ul></aside><aside id="archives-2" class="widget widget_archive"><div class="widget_title"><h3>Arquivos</h3></div>		<ul>
+	<li><a href='../2016/10/index.html'>outubro 2016</a></li>
+	<li><a href='../2016/09/index.html'>setembro 2016</a></li>
+		</ul>
+</aside><aside id="categories-2" class="widget widget_categories"><div class="widget_title"><h3>Categorias</h3></div>		<ul>
+	<li class="cat-item cat-item-96"><a href="../category/back-end/index.html" >Back-end</a>
+</li>
+	<li class="cat-item cat-item-95"><a href="../category/front-end/index.html" >Front-end</a>
+</li>
+	<li class="cat-item cat-item-89"><a href="../category/html5/index.html" >HTML5</a>
+</li>
+	<li class="cat-item cat-item-181"><a href="../category/marketing-digital/index.html" >Marketing Digital</a>
+</li>
+	<li class="cat-item cat-item-98"><a href="../category/mercado-web/index.html" >Mercado WEB</a>
+</li>
+	<li class="cat-item cat-item-88"><a href="../category/programacao/index.html" >Programação</a>
+</li>
+	<li class="cat-item cat-item-198"><a href="../category/seguranca/index.html" >Segurança</a>
+</li>
+	<li class="cat-item cat-item-167"><a href="../category/seo/index.html" >SEO</a>
+</li>
+		</ul>
+</aside><aside id="meta-2" class="widget widget_meta"><div class="widget_title"><h3>Meta</h3></div>			<ul>
+			<li><a href="../wp-login.php?action=register">Registrar-se</a></li>			<li><a href="../wp-login.php">Entrar</a></li>
+			<li><a href="../feed/">Posts <abbr title="Really Simple Syndication">RSS</abbr></a></li>
+			<li><a href="../comments/feed/"><abbr title="em inglês: Really Simple Syndication">RSS</abbr> dos comentários</a></li>
+<li><a href="https://br.wordpress.org/" title="Powered by WordPress, uma plataforma semântica de vanguarda para publicação pessoal.">WordPress.org</a></li>			</ul>
+</aside>
+		</div> 
+	</div> </div></div></div>
+			</div>
+		</div></div>
+	</div>
+	
+		</div>
+			</div> <!--#main-->
+		</div> <!--#wrapper-->
+		<footer id="footer">
+			<div class="footer_wrapper">
+												
+				<div id="footer_copyright">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-6 col-sm-8">
+					<div class="clearfix">
+													<div class="pull-left">
+																										<img class="footer_logo" src="../wp-content/uploads/2015/08/cdf_digital_logo_colorido_rodape-50x53.png" alt="Logo footer"/>
+															</div>
+																			<div class="copyright_text">Copyright © 2015 CDF Digital</div>
+											</div>
+				</div>
+				<div class="col-md-6 col-sm-4">
+					<div class="clearfix">
+						<div class="pull-right xs-pull-left">
+																					<!-- Header top bar Socials -->
+															<div class="pull-right">
+									<div class="copyright_socials">
+										<ul class="clearfix">
+																					</ul>
+									</div>
+								</div>
+													</div>
+						<div class="pull-right xs-pull-left hidden-sm hidden-xs">
+							<ul class="footer_menu heading_font clearfix">
+							    <li id="menu-item-2193" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2193"><a href="../termos-de-uso/index.html">Termos de uso</a></li>
+<li id="menu-item-2192" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2192"><a href="../politica-de-privacidade/index.html">Política de Privacidade</a></li>
+<li id="menu-item-2191" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2191"><a href="../aviso-legal/index.html">Aviso Legal</a></li>
+						    </ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+			</div>
+		</footer>
+		
+				
+		<!-- Searchform -->
+		<div class="modal fade" id="searchModal" tabindex="-1" role="dialog" aria-labelledby="searchModal">
+	<div class="modal-dialog" role="document">
+		<div class="modal-content">
+		
+			<div class="modal-body heading_font">
+				<div class="search-title">Busca</div>
+				<form role="search" method="get" id="searchform" action="#" onsubmit="return false;">
+				    <div class="search-wrapper">
+				        <input placeholder="Comece a digitar aqui ..." type="text" class="form-control search-input" value="" name="s" id="s" />
+				        <button type="submit" class="search-submit" ><i class="fa fa-search"></i></button>
+				    </div>
+				</form>
+			</div>
+		
+		</div>
+	</div>
+</div>		
+		<script type="text/javascript">
+			var cf7_custom_image = '../wp-content/themes/masterstudy/assets/img/';
+		</script>
+		
+				
+	<script type='text/javascript' src='../wp-content/plugins/akismet/_inc/form.js'></script>
+<script type='text/javascript' src='../wp-content/plugins/contact-form-7/includes/js/jquery.form.min.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var _wpcf7 = {"loaderUrl":"http:\/\/localhost:8082\/wp-content\/themes\/masterstudy\/assets\/img\/ajax-loader.gif","sending":"Enviando ..."};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../wp-content/plugins/contact-form-7/includes/js/scripts.js'></script>
+<script type='text/javascript' src='../wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var woocommerce_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/corrigindo-https-em-seu-site-eliminando-ocorrencias-de-mixed-content\/?wc-ajax=%%endpoint%%"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js'></script>
+<script type='text/javascript' src='../wp-content/plugins/woocommerce/assets/js/jquery-cookie/jquery.cookie.min.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wc_cart_fragments_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/corrigindo-https-em-seu-site-eliminando-ocorrencias-de-mixed-content\/?wc-ajax=%%endpoint%%","fragment_name":"wc_fragments"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js'></script>
+<script type='text/javascript' src='../wp-includes/js/comment-reply.min.js'></script>
+<script type='text/javascript' src='../wp-content/themes/masterstudy/assets/js/jquery-migrate-1.2.1.min.js'></script>
+<script type='text/javascript' src='../wp-content/themes/masterstudy/assets/js/bootstrap.min.js'></script>
+<script type='text/javascript' src='../wp-content/themes/masterstudy/assets/js/jquery.fancybox.js'></script>
+<script type='text/javascript' src='../wp-content/themes/masterstudy/assets/js/jquery.carouFredSel-6.2.1.min.js'></script>
+<script type='text/javascript' src='../wp-content/themes/masterstudy/assets/js/jquery.countdown.js'></script>
+<script type='text/javascript' src='../wp-content/themes/masterstudy/assets/js/select2.full.min.js'></script>
+<script type='text/javascript' src='../wp-content/themes/masterstudy/assets/js/imagesloaded.pkgd.min.js'></script>
+<script type='text/javascript' src='../wp-content/plugins/js_composer/assets/lib/bower/isotope/dist/isotope.pkgd.min.js'></script>
+<script type='text/javascript' src='../wp-content/themes/masterstudy/assets/js/custom.js'></script>
+<script type='text/javascript' src='../wp-content/plugins/js_composer/assets/js/js_composer_front.js'></script>
+	</body>
+</html>

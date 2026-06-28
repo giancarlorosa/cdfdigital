@@ -1,0 +1,49 @@
+/*
+	Theme Name: Master Study
+	Theme URI: http://stylemix.net
+	Author: StylemixThemes
+	Author URI: http://stylemix.net
+	Description: MasterStudy is the best WordPress theme for the Education & Learning Center - for educational organizations, who sell courses and organize classes locally. Using Masterstudy you can easily setup a WordPress site for your education company.
+	Version: 1.2
+	License: GNU General Public License v2 or later
+	License URI: http://www.gnu.org/licenses/gpl-2.0.html
+	Tags: classes, courses, education, education center, learning center, tutoring, teaching, study, studying, learning, lessons, instructor, teacher, mentor
+	Text Domain: masterstudy
+*/
+
+.default-form .form-control, .newsletter-form .form-control {
+    background-color: #E9E9E9;
+    border: solid 2px #E1E1E1;
+}
+
+.default-form .form-control:focus, .newsletter-form .form-control:focus {
+    background-color: #E0E0E0;
+    border: solid 2px #D3D3D3;
+}
+
+.newsletter-form .form-group {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.landingpage {
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.landingpage .breadcrumbs_holder {
+    display: none;
+}
+
+.landingpage.no-footer #footer {
+    /* display: none; */
+    z-index: 9999999;
+}
+
+.landingpage.no-footer #wrapper {
+    background-color: transparent;
+}
+
+ol {
+    padding-left: 30px;
+}
